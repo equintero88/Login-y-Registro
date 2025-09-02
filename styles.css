@@ -1,0 +1,75 @@
+:root { font-family: system-ui, Arial, sans-serif; }
+* { box-sizing: border-box; }
+body { margin:0; background:#0b0e14; color:#e6e6e6; }
+
+.topbar {
+  display:flex; justify-content:space-between; align-items:center;
+  padding:12px 16px; background:#111623; border-bottom:1px solid #223;
+}
+
+.brand { opacity:.9; font-size:.95rem; }
+
+main { max-width:960px; margin:24px auto; padding:0 16px; }
+
+.view.is-hidden { display:none; }
+
+.card {
+  background:#121826; border:1px solid #223; border-radius:12px;
+  padding:16px; margin:16px 0;
+}
+
+label { display:block; margin:8px 0; }
+input {
+  width:100%; padding:10px; border-radius:8px; border:1px solid #334;
+  background:#0f1422; color:#e6e6e6;
+}
+
+button {
+  padding:10px 14px; border-radius:10px; border:1px solid #3a6;
+  background:#1a9; color:#042; font-weight:700; cursor:pointer;
+}
+button:disabled { opacity:.7; cursor:not-allowed; }
+
+.tabs { display:flex; gap:8px; margin-bottom:12px; }
+.tab {
+  background:#0f1422; border:1px solid #334; color:#ccd; padding:8px 12px; border-radius:8px;
+}
+.tab.is-active { background:#1a9; color:#042; border-color:#1a9; }
+
+.panel { display:none; }
+.panel.is-active { display:block; }
+
+.msg { display:block; min-height:1.2rem; margin-top:8px; color:#9fe; }
+
+.bar { display:flex; justify-content:space-between; align-items:center; }
+
+table { width:100%; border-collapse:collapse; margin-top:8px; }
+th, td { border-bottom:1px solid #223; padding:8px; text-align:left; }
+
+/* perfil*/
+.profile { display: grid; gap: 14px; }
+.profile-row { display: flex; align-items: center; gap: 12px; }
+
+.avatar {
+  width: 56px; height: 56px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: linear-gradient(135deg, #1a9, #46f);
+  color: #042; font-weight: 800; font-size: 1.1rem; letter-spacing: .5px;
+  border: 1px solid #3a6;
+}
+
+.profile-username { font-size: 1.25rem; font-weight: 700; }
+.profile-sub { opacity: .75; font-size: .9rem; }
+
+.profile-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 12px;
+}
+
+.stat {
+  background: #0f1422; border: 1px solid #223; border-radius: 12px;
+  padding: 12px;
+}
+.stat-label { font-size: .8rem; opacity: .7; margin-bottom: 6px; }
+.stat-value { font-size: 1.5rem; font-weight: 800; }
